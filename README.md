@@ -4,7 +4,7 @@ A GM screen for D&D 5e (2024 rules) on your CORSAIR XENEON EDGE. Turn order, HP,
 
 Get it on the **Elgato Marketplace**. This page is for help and support.
 
-!<img width="1920" height="960" alt="table-tracker-store-1-combat" src="https://github.com/user-attachments/assets/af60bc26-62b2-4e16-860c-c823135317af" />
+<img width="1920" height="960" alt="table-tracker-store-1-combat" src="https://github.com/user-attachments/assets/af60bc26-62b2-4e16-860c-c823135317af" />
 
 ## What you need
 - A CORSAIR XENEON EDGE with iCUE on Windows
