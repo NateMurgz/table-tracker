@@ -89,6 +89,9 @@ The Edge shows what Foundry reports. If a spell or attack has no active effect, 
 ## Support
 Open an **Issue** on this page with your iCUE version, Foundry version, dnd5e version and a photo or screenshot of the Edge.
 
+How it's made
+Designed, tested and maintained by me, a GM, at my own table. Built with AI coding assistance.
+
 ## Credits
 This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
