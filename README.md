@@ -4,7 +4,7 @@ A GM screen for D&D 5e (2024 rules) on your CORSAIR XENEON EDGE. Turn order, HP,
 
 Get it on the **Elgato Marketplace**. This page is for help and support.
 
-<img width="1920" height="960" alt="table-tracker-store-1-combat" src="https://github.com/user-attachments/assets/af60bc26-62b2-4e16-860c-c823135317af" />
+![Combat on the Edge](images/1-combat.png)
 
 ## What you need
 - A CORSAIR XENEON EDGE with iCUE on Windows
@@ -55,6 +55,20 @@ Tap **Roll initiative**, enter each player's roll, and run the fight by tapping 
 - **Between fights:** party cards with race and classes, a tap-through character sheet, and a GM screen with DCs, encounter budget, travel pace, rests, weather and the full rules reference
 - **After a fight:** damage dealt and taken, healing, finishing blows, who went down, plus a running recap for the session
 - **Optional:** turn reminders, condition tips, sounds, portraits
+
+## Screenshots
+
+**Monster stat blocks at a tap**
+![Monster stat block](images/2-monster.png)
+
+**Your party and a GM screen between fights**
+![Party view and GM screen](images/3-party.png)
+
+**Tap a hero for their sheet**
+![Character sheet](images/4-sheet.png)
+
+**Who did what, when the dust settles**
+![End-of-combat summary](images/5-summary.png)
 
 ## Troubleshooting
 **"Waiting for Foundry VTT"**
